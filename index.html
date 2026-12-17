@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Japo — Developer & Designer Portfolio</title>
+<meta name="claude:search" content="Personal portfolio for a web developer who also designs T-shirts and graphics. Shows GitHub projects (event-driven applets, a food website, an EXIF photo map plotter), a T-shirt design gallery with front and back views, skills, process and contact. Minimalist editorial look in silver gray with small yellow accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#works">Skip to projects</a>
+<header><div class="wrap"><nav aria-label="Main">
+<a class="logo" href="#top"><i></i><span id="brand"></span></a>
+<button class="burger" aria-expanded="false" aria-controls="links">Menu</button>
+<ul class="links" id="links"></ul>
+</nav></div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap grid">
+<div>
+<div class="name in" id="heroName"></div>
+<h1 class="in"><span>Part developer.</span><span class="o">Part designer.</span><span>Always <mark>creating.</mark></span></h1>
+<p class="in" id="heroDesc"></p>
+<div class="btns in"><a class="btn pri" href="#works">Explore my work</a><a class="btn sec" href="#contact">Contact me</a></div>
+</div>
+<div class="art in" aria-hidden="true">
+<svg viewBox="0 0 400 420" preserveAspectRatio="xMidYMid slice">
+<g stroke="#C0C0C0" stroke-width="1"><path d="M0 105H400M0 210H400M0 315H400M100 0V420M200 0V420M300 0V420" fill="none"/></g>
+<rect x="200" y="210" width="100" height="105" fill="#252525"/>
+<circle cx="150" cy="157" r="52" fill="#FFFFFF" stroke="#454545" stroke-width="2"/>
+<rect x="100" y="315" width="100" height="14" fill="#E8D44D"/>
+<path d="M70 70l-34 34 34 34M130 70l34 34-34 34" fill="none" stroke="#252525" stroke-width="10" stroke-linecap="square" transform="translate(190 190)"/>
+<path d="M232 252l-40 0 0 0M240 262h-60" stroke="#E5E5E5" stroke-width="0"/>
+<path d="M228 240l22-14 14 14 14-14 22 14-12 18v44h-48v-44z" fill="#454545"/>
+</svg></div>
+</div></section>
+
+<section id="about"><div class="wrap two">
+<div><h2>About</h2></div>
+<div><p class="lead" id="aboutIntro"></p><dl id="aboutList"></dl></div>
+</div></section>
+
+<section id="works"><div class="wrap">
+<div class="head"><h2>Selected<br>works</h2><div class="filters" id="filters" role="group" aria-label="Filter projects"></div></div>
+<div class="works" id="workGrid"></div>
+<p class="note" id="workNote"></p>
+</div></section>
+
+<section id="design" class="tees"><div class="wrap">
+<div class="head"><h2>Graphic design<br>&amp; <mark>tees</mark></h2><p style="max-width:34ch;margin:0;color:var(--ink2)" id="designIntro"></p></div>
+<div class="tgrid" id="teeGrid"></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills &amp; tools</h2>
+<div class="sk" id="skillGrid"></div>
+</div></section>
+
+<section id="process" class="dark"><div class="wrap">
+<h2>How I work</h2>
+<ol class="steps" id="steps"></ol>
+</div></section>
+
+<section id="contact" class="dark" style="border-top:1px solid #454545"><div class="wrap">
+<h2>Have an idea?<br>Let’s make something <mark>meaningful.</mark></h2>
+<a class="mail" id="mail"></a>
+<ul class="soc" id="soc"></ul>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div><b id="fbrand"></b> <span id="copy"></span></div>
+<div id="fsoc"></div>
+<button class="top" id="toTop">Back to top</button>
+</div></footer>
+<div class="dot" id="dot"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
